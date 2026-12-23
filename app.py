@@ -10,9 +10,10 @@ st.set_page_config(page_title="한끼노트", page_icon="🍲", layout="centered
 # ---------------------------------------------------------
 # 1. 한끼노트 스타일 CSS (사진 2장 디자인 반영)
 # ---------------------------------------------------------
-CUSTOM_CSS = """
-<style>
-@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+</style>
+"""
+st.markdown(CUSTOM_CSS, unsafe_allow_html=True)
+
 
 html, body, [class*="css"] {
     font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
