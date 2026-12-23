@@ -358,8 +358,25 @@ if "recipes" not in st.session_state:
                 {"name": {"KR": "청양고추", "EN": "Cheongyang chili pepper"}, "amount": 1, "unit": {"KR": "개", "EN": " pc"}, "note": ""},
                 {"name": {"KR": "소면", "EN": "Somyeon noodles"}, "amount": 2, "unit": {"KR": "인분", "EN": " servings"}, "note": ""},
             ],
-            "steps": {
-
-                {"name": {"KR": "청양고추", "EN": "Cheongyang chili pepper"}, "amount": 1, "unit": {"KR": "개", "EN": " pc"}, "note": ""},
-                {"name": {"KR": "소면", "EN": "Somyeon noodles"}, "amount": 2, "unit": {"KR": "인분", "EN": " servings"}, "note": ""},
+                        "steps": {
+                "KR": [
+                    "볼에 갈배 음료, 설탕 3큰술, 식초 8큰술, 고추장 4큰술, 참치액 1큰술, 다진 마늘 1큰술을 넣고 잘 섞어 양념장을 만듭니다.",
+                    "양념장은 냉동실에 잠시 넣어 살얼음이 살짝 끼게 차갑게 준비합니다.",
+                    "오이와 청양고추 등 채소를 먹기 좋게 채 썰어 그릇에 담습니다.",
+                    "삶아 찬물에 헹군 소면과 회를 올리고 차가운 육수를 부어 완성합니다.",
+                ],
+                "EN": [
+                    "Mix pear drink, 3 tbsp sugar, 8 tbsp vinegar, 4 tbsp gochujang, 1 tbsp tuna extract, and 1 tbsp minced garlic in a bowl.",
+                    "Chill the sauce mixture in the freezer until slightly slushy.",
+                    "Julienne cucumber and chili pepper into bite-sized strips and place in a bowl.",
+                    "Top with boiled & rinsed somyeon noodles and sliced raw fish, then pour the icy broth over.",
+                ],
+            },
+            "tips": {
+                "KR": "예시 데이터입니다. 목록에서 실제 유튜브 링크로 변환하시면 영상 속 레시피로 자동 정리됩니다.",
+                "EN": "This is sample data. Paste a real YouTube link on the main page to extract an actual recipe.",
+            },
+            "is_sample": True,
+        }
+    ]
 
