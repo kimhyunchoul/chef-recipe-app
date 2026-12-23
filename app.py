@@ -43,7 +43,7 @@ if st.button("레시피 뽑기", type="primary"):
                 4. 요리 팁 / 주의사항
                 """
         response = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3.5-flash-lite",
             contents=types.Content(
                 parts=[
                     types.Part(
