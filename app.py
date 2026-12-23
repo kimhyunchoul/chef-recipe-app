@@ -347,7 +347,7 @@ if "recipes" not in st.session_state:
             "current_servings": 2,
             "url": "https://www.youtube.com/watch?v=mDBxzPS_6HQ",
             "thumb": "https://img.youtube.com/vi/mDBxzPS_6HQ/hqdefault.jpg",
-            "ingredients": [
+                       "ingredients": [
                 {"name": {"KR": "갈배 음료 (238ml 소캔)", "EN": "Korean Pear Drink (238ml)"}, "amount": 1, "unit": {"KR": "캔", "EN": " can"}, "note": "(238ml)"},
                 {"name": {"KR": "설탕", "EN": "Sugar"}, "amount": 3, "unit": {"KR": "큰술", "EN": " tbsp"}, "note": ""},
                 {"name": {"KR": "식초", "EN": "Vinegar"}, "amount": 8, "unit": {"KR": "큰술", "EN": " tbsp"}, "note": ""},
@@ -355,6 +355,11 @@ if "recipes" not in st.session_state:
                 {"name": {"KR": "액젓 또는 참치액", "EN": "Fish sauce or Tuna extract"}, "amount": 1, "unit": {"KR": "큰술", "EN": " tbsp"}, "note": ""},
                 {"name": {"KR": "다진 마늘", "EN": "Minced garlic"}, "amount": 1, "unit": {"KR": "큰술", "EN": " tbsp"}, "note": ""},
                 {"name": {"KR": "오이", "EN": "Cucumber"}, "amount": 0.5, "unit": {"KR": "개", "EN": " pc"}, "note": ""},
+                {"name": {"KR": "청양고추", "EN": "Cheongyang chili pepper"}, "amount": 1, "unit": {"KR": "개", "EN": " pc"}, "note": ""},
+                {"name": {"KR": "소면", "EN": "Somyeon noodles"}, "amount": 2, "unit": {"KR": "인분", "EN": " servings"}, "note": ""},
+            ],
+            "steps": {
+
                 {"name": {"KR": "청양고추", "EN": "Cheongyang chili pepper"}, "amount": 1, "unit": {"KR": "개", "EN": " pc"}, "note": ""},
                 {"name": {"KR": "소면", "EN": "Somyeon noodles"}, "amount": 2, "unit": {"KR": "인분", "EN": " servings"}, "note": ""},
 
